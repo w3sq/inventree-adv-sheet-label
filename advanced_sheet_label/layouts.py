@@ -295,6 +295,32 @@ LAYOUTS = {
         row_spacing=0,
         corner_radius=0
     ),
+    "8705": SheetLayout(
+        display_name="8705",
+        page_size=PAPER_SIZES["A4"],
+        label_width=70,
+        label_height=36,
+        columns=3,
+        rows=8,
+        column_spacing=0,
+        row_spacing=0,
+        corner_radius=0,
+        spacing_top=None,
+        spacing_left=None
+    ),
+    "8697": SheetLayout(
+        display_name="8697",
+        page_size=PAPER_SIZES["A4"],
+        label_width=38.1,
+        label_height=21.2,
+        columns=5,
+        rows=13,
+        column_spacing=0,
+        row_spacing=0,
+        corner_radius=0,
+        spacing_top=None,
+        spacing_left=None
+    ),
 }
 
 LAYOUT_SELECT_OPTIONS = [
